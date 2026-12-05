@@ -18,7 +18,6 @@
 <p align="center">
 <a href="https://www.youtube.com/@hista" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg" alt="apoorvtyagi" height="20" width="20" /></a>&nbsp;
 <a href="https://github.com/hacanna42" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg" alt="apoorvtyagi" height="20" width="20" /></a>&nbsp;
-<a href="https://instagram.com/24annac"><img align="center" alt="Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" /></a>
 </p>
 
 ### 🤵 About Me:
@@ -34,7 +33,7 @@
 - I'm a translator for **Among us**<br><br><br>
 <div align="center" style="display: flex; justify-content: between;">
   
-![Hacanna42](https://solvedac-cards-starcea.paring.moe/profile/hacanna42?size=200) &nbsp; ![](https://github-readme-streak-stats.herokuapp.com/?user=Hacanna42&theme=buefy&hide_border=false)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Hacanna42&theme=buefy&hide_border=false)
 </div>
 
 
