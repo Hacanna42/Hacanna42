@@ -1,39 +1,62 @@
-![header](https://capsule-render.vercel.app/api?type=cylinder&color=timeGradient&height=150&section=header&text=Hacanna42&fontSize=90)
-<!--
-==================== Header session ========================
--->
-<div align="center">
-<h2>Hack, Wanna, Ultimate question of life, the universe, and everything.</h2>
-
-
-<!--
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=plastic&logo=heroku&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=plastic&logo=npm&logoColor=white) ![UNITY](https://img.shields.io/badge/Unity-%2320232a.svg?style=plastic&logo=unity&logoColor=white) ![IOS](https://img.shields.io/badge/IOS-%2320232a.svg?style=plastic&logo=apple&logoColor=white) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=plastic&logo=android&logoColor=%a4c639) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=plastic&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=plastic&logo=mysql&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=plastic&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=plastic&logo=adobephotoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=plastic&logo=Adobe%20XD&logoColor=#FF61F6)
--->
-  </div>
-
-<!--
-==================== Body session ========================
--->
-
 <p align="center">
-<a href="https://www.youtube.com/@hista" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg" alt="apoorvtyagi" height="20" width="20" /></a>&nbsp;
-<a href="https://github.com/hacanna42" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg" alt="apoorvtyagi" height="20" width="20" /></a>&nbsp;
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,55:312e81,100:7c3aed&height=220&section=header&text=Hista&fontSize=80&fontColor=ffffff&fontAlignY=42&desc=Building%20a%20future%20where%20work%20is%20optional.&descSize=19&descAlignY=68&animation=fadeIn" width="100%" alt="Hista — Building a future where work is optional." />
 </p>
 
-### 🤵 About Me:
-- 🏦 I'm a free-spirited person who likes to create fun things.
-- 🌱 To build what I envision, I learn everything I can.
-- ⚡ Quote: A developer is not just someone who codes, but someone who uses code to solve problems.
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=15%2C000+users.+12+agents.+1+human.;Launched+my+first+app+in+high+school.;Featured+on+BBC%2C+EBS+%26+more." alt="Typing intro" />
+  </a>
+</p>
 
+<p align="center">
+  <a href="https://hista.dev"><img src="https://img.shields.io/badge/hista.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="hista.dev" /></a>
+  <a href="https://www.youtube.com/@%ED%9E%88%EC%8A%A4%ED%83%80"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://hacanna42.tistory.com"><img src="https://img.shields.io/badge/Blog-EB531F?style=for-the-badge&logo=tistory&logoColor=white" alt="Blog" /></a>
+</p>
 
-<br><br>
-<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Talking about Personal Stuffs...***<br>
-- I’m currently learning **Java & OOP**<br>
-- I'm a developer of **Ludinf**<br>
-- I'm a translator for **Among us**<br><br><br>
-<div align="center" style="display: flex; justify-content: between;">
-  
-![](https://github-readme-streak-stats.herokuapp.com/?user=Hacanna42&theme=buefy&hide_border=false)
-</div>
+<br />
 
+## 🌅 Why I build
 
+For most of history, people have had to work in order to live. I think AI is about to change that.
+As AI takes over more of the work we do, the real question stops being *what do you do for a living?* and becomes **what do you live for?**
+
+I'm a developer trying to move the world toward that future: building products where AI does the work, so people can spend their time finding their own lives.
+
+<br />
+
+## 🙋 About Me
+
+- 🌙 I've been building **[Ludinf](https://ludinf.app)**, a dream journal & AI dream-interpretation app, on my own since high school. **15,000+ members · 150,000+ dreams recorded.**
+- 🛸 Did the Korean localization for **[Among Us](https://www.innersloth.com/games/among-us/)**. My name is in the in-game credits. Honestly, still my proudest achievement.
+- 🤖 I run a team of 12 AI agents on **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** & **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)**. They handle most of my routine work, and I build the tools they run on.
+- 🎓 Graduated from **Woowa Tech Course (우아한테크코스)**, 7th cohort, Backend.
+- 🎬 Running the YouTube channel **[@히스타](https://www.youtube.com/@%ED%9E%88%EC%8A%A4%ED%83%80)** with **10M+ total views.**
+- 🛠️ Turning ideas into shipped products at **[hista.dev](https://hista.dev)**.
+- 🧠 Currently going deep on **LLM engineering** and **agent harnesses**.
+
+<br />
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| **[Ludinf](https://ludinf.app)** | Dream journal & AI dream interpretation app on iOS and Android, with a paid subscription | Flutter · Spring Boot · PostgreSQL · AWS |
+| **[MyMausApp](https://github.com/Hacanna42/MyMausApp)** | Mobile app for self-hosted OpenMausBot agents | Flutter · Dart |
+| **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | Open-source agent platform where bots get their own computer (contributor) | TypeScript |
+
+<p align="center"><sub><i>…and many more in private repos.</i></sub></p>
+
+<br />
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="./assets/stack-deprecated.svg" width="490" alt="Java, Spring Boot, JPA (Hibernate), PostgreSQL, MySQL, Node.js, Express, Python, Flask, Django, C, JavaScript, TypeScript, React, Flutter, Dart, Android, AWS, Docker, Nginx, Grafana — deprecated" />
+</p>
+
+<p align="center"><i>…was. Does it even matter anymore? I've got agents now.</i></p>
+
+<br />
+
+<p align="center"><sub><i>Let AI do the work. Go live your life. 💸</i></sub></p>
