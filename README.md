@@ -21,7 +21,7 @@
 For most of history, people have had to work in order to live. I think AI is about to change that.
 As AI takes over more of the work we do, the real question stops being *what do you do for a living?* and becomes **what do you live for?**
 
-I'm a developer trying to move the world toward that future: building products where AI does the work, so people can spend their time finding their own lives.
+I'm a developer trying to move the world toward that future: building products where AI does the work, so people can spend their time on what they live for.
 
 <br />
 
@@ -41,9 +41,9 @@ I'm a developer trying to move the world toward that future: building products w
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| **[Ludinf](https://ludinf.app)** | Dream journal & AI dream interpretation app on iOS and Android, with a paid subscription | Flutter · Spring Boot · PostgreSQL · AWS |
+| **[Ludinf](https://ludinf.app)** | Dream journal & AI dream-interpretation app on iOS and Android, with a paid subscription | Flutter · Spring Boot · PostgreSQL · AWS |
 | **[MyMausApp](https://github.com/Hacanna42/MyMausApp)** | Mobile app for self-hosted OpenMausBot agents | Flutter · Dart |
-| **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | Open-source agent platform where bots get their own computer (contributor) | TypeScript |
+| **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | Open-source agent platform where each bot gets its own computer (contributor) | TypeScript |
 
 <p align="center"><sub><i>…and many more in private repos.</i></sub></p>
 
