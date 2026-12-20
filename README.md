@@ -43,9 +43,18 @@ I'm a developer trying to move the world toward that future: building products w
 | :-- | :-- | :-- |
 | **[Ludinf](https://ludinf.app)** | Dream journal & AI dream-interpretation app on iOS and Android, with a paid subscription | Flutter · Spring Boot · PostgreSQL · AWS |
 | **[MyMausApp](https://github.com/Hacanna42/MyMausApp)** | Mobile app for self-hosted OpenMausBot agents | Flutter · Dart |
-| **[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** | Open-source agent platform where each bot gets its own computer (contributor) | TypeScript |
 
 <p align="center"><sub><i>…and many more in private repos.</i></sub></p>
+
+<br />
+
+## 🤝 Open Source Contributions
+
+<p align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="Open source contributions: milind-soni/OpenMausBot (32.9k stars), fundotinc/joyride (722 stars), woowacourse-teams/2025-PhotoGather (12 stars)" />
+</p>
+
+<p align="center"><sub><a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a> · <a href="https://github.com/fundotinc/joyride">joyride</a> · <a href="https://github.com/woowacourse-teams/2025-PhotoGather">2025-PhotoGather</a></sub></p>
 
 <br />
 
