@@ -51,10 +51,12 @@ I'm a developer trying to move the world toward that future: building products w
 ## 🤝 Open Source Contributions
 
 <p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="Open source contributions: milind-soni/OpenMausBot (32.9k stars), fundotinc/joyride (722 stars), woowacourse-teams/2025-PhotoGather (12 stars)" />
+  <a href="https://github.com/search?q=author%3AHacanna42+is%3Apr+is%3Amerged+is%3Apublic+-user%3AHacanna42&type=pullrequests">
+    <img src="https://raw.githubusercontent.com/Hacanna42/Hacanna42/output/contributions.svg" width="100%" alt="Open source projects I've contributed to, with live star, fork and merged PR counts" />
+  </a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a> · <a href="https://github.com/fundotinc/joyride">joyride</a> · <a href="https://github.com/woowacourse-teams/2025-PhotoGather">2025-PhotoGather</a></sub></p>
+<p align="center"><sub><a href="https://github.com/milind-soni/OpenMausBot">OpenMausBot</a> · <a href="https://github.com/agentes-chat/agentes-chat">agentes-chat</a> · <a href="https://github.com/fundotinc/joyride">joyride</a> · <a href="https://github.com/woowacourse-teams/2025-PhotoGather">2025-PhotoGather</a></sub></p>
 
 <br />
 
