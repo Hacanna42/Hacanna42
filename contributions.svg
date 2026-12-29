@@ -45,7 +45,7 @@
   <text x="95" y="115" class="ow">agentes-chat</text>
   <text x="36" y="152" class="ds">Self-hosted Slack alternative where your team and AI agents work together</text>
   <circle cx="41" cy="178" r="4.5" fill="#3178c6"/>
-  <text x="52" y="182" class="mt">TypeScript<tspan dx="10" fill="#334155">·</tspan><tspan dx="10">549 forks</tspan><tspan dx="10" fill="#334155">·</tspan><tspan dx="10" class="mp">13 merged PRs</tspan></text>
+  <text x="52" y="182" class="mt">TypeScript<tspan dx="10" fill="#334155">·</tspan><tspan dx="10">549 forks</tspan><tspan dx="10" fill="#334155">·</tspan><tspan dx="10" class="mp">14 merged PRs</tspan></text>
   <text x="642" y="154" class="num">2.5k</text>
 </g><g class="slide i2" style="animation-delay:-9.0s">
   <circle cx="58" cy="96" r="22" fill="#e2e8f0"/>
@@ -55,7 +55,7 @@
   <text x="95" y="115" class="ow">fundotinc</text>
   <text x="36" y="152" class="ds">Skydive foreground prototype for stock Android</text>
   <circle cx="41" cy="178" r="4.5" fill="#A97BFF"/>
-  <text x="52" y="182" class="mt">Kotlin<tspan dx="10" fill="#334155">·</tspan><tspan dx="10">252 forks</tspan><tspan dx="10" fill="#334155">·</tspan><tspan dx="10" class="mp">1 merged PR</tspan></text>
+  <text x="52" y="182" class="mt">Kotlin<tspan dx="10" fill="#334155">·</tspan><tspan dx="10">253 forks</tspan><tspan dx="10" fill="#334155">·</tspan><tspan dx="10" class="mp">1 merged PR</tspan></text>
   <text x="642" y="154" class="num">1k</text>
 </g><g class="slide i3" style="animation-delay:-4.5s">
   <circle cx="58" cy="96" r="22" fill="#e2e8f0"/>
